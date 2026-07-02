@@ -11,3 +11,7 @@ Aquí se guardan pequeños ejemplos y ejercicios mientras aprendo a colaborar en
 1. Crea una rama nueva para tu cambio.
 2. Haz tus modificaciones.
 3. Abre un Pull Request describiendo qué cambiaste y por qué.
+
+## Licencia
+
+Este proyecto está disponible bajo la licencia [MIT](LICENSE).
